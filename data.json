@@ -65,27 +65,6 @@
     "price": 15.00,
     "image": "img/shop/cappello_bianco.webp"
   },
-  "Cappello Ciccio's": {
-    "sizes": [
-      "unica"
-    ],
-    "price": 15.00,
-    "image": "img/shop/cappello_nero.webp"
-  },
-  "Cappello Ciccio's Burger Truck": {
-    "sizes": [
-      "unica"
-    ],
-    "price": 15.00,
-    "image": "img/shop/cappello_rosso.webp"
-  },
-  "Cappello Ciccio's Fottuto Vizio": {
-    "sizes": [
-      "unica"
-    ],
-    "price": 15.00,
-    "image": "img/shop/cappello_vizio.webp"
-  },
   "Tshirt Ciccio's Gluten Free": {
     "sizes": [
       "S",
