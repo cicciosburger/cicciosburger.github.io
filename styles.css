@@ -2694,3 +2694,126 @@ a {
         width: auto;
     }
 }
+
+/* ==================================================================
+   NEVE STAGIONALE — hero + tutte le sezioni (modali)
+   Nessun JS, nessun asset. Layer GPU (transform), tile 300px.
+   Spegnere: <html data-snow="off">
+   ================================================================== */
+html {
+    /* livello lontano: fiocchi piccoli, lento */
+    --ciccio-snow-far:
+        radial-gradient(circle 1.2px at 12% 14%, rgba(255, 255, 255, .85) 99%, transparent 100%),
+        radial-gradient(circle 1px at 37% 33%, rgba(255, 255, 255, .70) 99%, transparent 100%),
+        radial-gradient(circle 1.3px at 61% 21%, rgba(255, 255, 255, .80) 99%, transparent 100%),
+        radial-gradient(circle 1px at 78% 58%, rgba(255, 255, 255, .65) 99%, transparent 100%),
+        radial-gradient(circle 1.2px at 29% 81%, rgba(255, 255, 255, .75) 99%, transparent 100%),
+        radial-gradient(circle 1px at 88% 92%, rgba(255, 255, 255, .60) 99%, transparent 100%);
+    /* livello vicino: fiocchi più grandi, veloce */
+    --ciccio-snow-near:
+        radial-gradient(circle 2px at 22% 24%, rgba(255, 255, 255, 1) 99%, transparent 100%),
+        radial-gradient(circle 1.7px at 55% 62%, rgba(255, 255, 255, .92) 99%, transparent 100%),
+        radial-gradient(circle 2.2px at 82% 12%, rgba(255, 255, 255, .96) 99%, transparent 100%),
+        radial-gradient(circle 1.8px at 41% 88%, rgba(255, 255, 255, .88) 99%, transparent 100%);
+}
+
+/* --- hero della home --- */
+#landing-page>header {
+    position: relative;
+}
+
+#landing-page>header::before,
+#landing-page>header::after {
+    content: "";
+    position: absolute;
+    top: -300px;
+    right: -10px;
+    bottom: -300px;
+    left: -10px;
+    z-index: 1;
+    pointer-events: none;
+    background-repeat: repeat;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent calc(100% - 300px));
+    mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent calc(100% - 300px));
+    animation: ciccio-snow linear infinite;
+    will-change: transform;
+}
+
+#landing-page>header::before {
+    background-image: var(--ciccio-snow-far);
+    background-size: 170px 300px;
+    animation-duration: 34s;
+}
+
+#landing-page>header::after {
+    background-image: var(--ciccio-snow-near);
+    background-size: 230px 300px;
+    animation-duration: 19s;
+    opacity: .92;
+}
+
+/* --- tutte le altre sezioni: seleziona locale, menu, storia,
+       ordini, club, feedback, personalizzazione --- */
+.modal {
+    isolation: isolate;
+}
+
+.modal::before,
+.modal::after {
+    content: "";
+    position: absolute;
+    top: -300px;
+    left: 0;
+    right: 0;
+    height: calc(100% + 300px);
+    z-index: 900;
+    pointer-events: none;
+    background-repeat: repeat;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(300px + 20vh), transparent calc(300px + 55vh));
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(300px + 20vh), transparent calc(300px + 55vh));
+    animation: ciccio-snow linear infinite;
+    will-change: transform;
+}
+
+.modal::before {
+    background-image: var(--ciccio-snow-far);
+    background-size: 170px 300px;
+    animation-duration: 34s;
+    opacity: .75;
+}
+
+.modal::after {
+    background-image: var(--ciccio-snow-near);
+    background-size: 230px 300px;
+    animation-duration: 19s;
+    opacity: .62;
+}
+
+@keyframes ciccio-snow {
+    from {
+        transform: translate3d(0, -300px, 0);
+    }
+
+    to {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+html[data-snow="off"] #landing-page>header::before,
+html[data-snow="off"] #landing-page>header::after,
+html[data-snow="off"] .modal::before,
+html[data-snow="off"] .modal::after {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #landing-page>header::before,
+    #landing-page>header::after,
+    .modal::before,
+    .modal::after {
+        animation: none;
+        transform: translate3d(0, -150px, 0);
+        opacity: .4;
+    }
+}
