@@ -33,16 +33,14 @@
       "price": 7.0,
       "ingredients": "patate con buccia**, crema cheddar home made, bacon croccante",
       "thumb": "./img/menu/starters/baconcheesefries.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "BACON CHEDDAR FRIES ",
       "price": 7.0,
       "ingredients": "patate con buccia**, crema cheddar home made sg, bacon croccante",
       "thumb": "./img/menu/starters/baconcheesefries.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "NUGGETS",
@@ -199,19 +197,6 @@
       "available_in": []
     },
     {
-      "title": "CRISPY GOAT",
-      "price": 9.9,
-      "ingredients": "bun, burger di pollo pastellato e fritto*, cheddar, bacon, lattuga, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/crispygoat.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
       "title": "BRIE",
       "price": 9.9,
       "ingredients": "bun, burger di manzo 170g, songino, brie, cipolla caramellata, bacon, salsa Ciccio's",
@@ -233,19 +218,6 @@
         "LUMIA",
         "STADIO",
         "SPERLINGA"
-      ]
-    },
-    {
-      "title": "TALÈ",
-      "price": 9.9,
-      "ingredients": "bun, burger di manzo 170g, songino, taleggio, guanciale croccante, pere caramellate, nocciole, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/tale.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
       ]
     },
     {
@@ -286,8 +258,7 @@
       "price": 9.9,
       "ingredients": "bun, tuma caramellata con confettura di pesca gialla, composta di cipolla rossa, songino, tuma, cipolla caramellata, cipolla croccante, salsa Ciccio's",
       "thumb": "./img/menu/ciccios/tuma.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "DOUBLE TRIPLE",
@@ -356,41 +327,10 @@
       ]
     },
     {
-      "title": "ZOLA",
-      "price": 9.9,
-      "ingredients": "bun, burger di manzo 170g, songino, gorgonzola, pere caramellate, noci",
-      "thumb": "./img/menu/ciccios/zola.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "CRISPY GOAT ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di pollo pastellato e fritto* sg, cheddar, bacon, lattuga, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/crispygoat.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
       "title": "BRIE ",
       "price": 13.9,
       "ingredients": "bun sg, burger di manzo sg, songino, brie, cipolla caramellata, bacon, salsa Ciccio's",
       "thumb": "./img/menu/ciccios/brie.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "TALÈ ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di manzo sg, songino, taleggio, guanciale croccante, pere caramellate, nocciole, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/tale.webp",
       "available_in": [
         "GLUTENFREE"
       ]
@@ -454,15 +394,6 @@
       "price": 15.9,
       "ingredients": "bun sg, doppio burger di manzo sg, pomodoro, lattuga, cheddar, scamorza, bacon, salsa Ciccio's",
       "thumb": "./img/menu/ciccios/BIG.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "ZOLA ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di manzo sg, songino, gorgonzola, pere caramellate, noci",
-      "thumb": "./img/menu/ciccios/zola.webp",
       "available_in": [
         "GLUTENFREE"
       ]
@@ -577,48 +508,42 @@
       "price": 10.0,
       "ingredients": "bun, burger di manzo 170g, salsa Ciccio's",
       "thumb": "./img/menu/classic/hamburger.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "CHEESEBURGER",
       "price": 10.0,
       "ingredients": "bun, burger di manzo 170g, cheddar, salsa Ciccio's",
       "thumb": "./img/menu/classic/cheeseburger.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "BACON CHEESEBURGER",
       "price": 10.0,
       "ingredients": "bun, burger di manzo 170g, cheddar, bacon, salsa Ciccio's",
       "thumb": "./img/menu/classic/baconcheeseburger.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "AMERICAN BACONCHEESE",
       "price": 10.0,
       "ingredients": "bun, burger di manzo 170g, cheddar, bacon, pomodoro, lattuga, salsa Ciccio's",
       "thumb": "./img/menu/classic/americanbaconcheese.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "BRIE",
       "price": 10.0,
       "ingredients": "bun, burger di manzo 170g, songino, brie, cipolla caramellata, bacon, salsa Ciccio's",
       "thumb": "./img/menu/ciccios/brie.webp",
-      "available_in": [
-      ]
+      "available_in": []
     },
     {
       "title": "PANCETTA",
       "price": 10.0,
       "ingredients": "bun, burger di manzo 170g, songino, scamorza, pancetta dolce, cipolla caramellata, confettura di fichi, cipolla croccante, salsa Ciccio's",
       "thumb": "./img/menu/ciccios/pancetta.webp",
-      "available_in": [
-      ]
+      "available_in": []
     }
   ],
   "HAPPY CICCIO'S": [
@@ -705,36 +630,10 @@
       ]
     },
     {
-      "title": "ZOLA MENU",
-      "price": 14.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/zola.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
       "title": "BRIE MENU",
       "price": 14.9,
       "ingredients": null,
       "thumb": "./img/menu/ciccios/brie.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "CRISPY GOAT MENU",
-      "price": 14.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/crispygoat.webp",
       "available_in": [
         "LUMIA",
         "STADIO",
@@ -787,19 +686,6 @@
       "price": 14.9,
       "ingredients": null,
       "thumb": "./img/menu/ciccios/supercrispy.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "TALE' MENU",
-      "price": 14.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/tale.webp",
       "available_in": [
         "LUMIA",
         "STADIO",
