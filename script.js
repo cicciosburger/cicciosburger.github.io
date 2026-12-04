@@ -90,6 +90,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     let allergeniIngredientiMap = {};
     let menuData = null;
+    let foodtruckEvent = null;
     let scrollTargetId = null;
     let currentStore = "LUMIA";
 
@@ -205,10 +206,17 @@ document.addEventListener('DOMContentLoaded', function () {
                     if (!localRes.ok) throw new Error('Fallback menu.json non trovato');
                     return localRes.json();
                 });
+            }),
+            fetch('foodtruck-evento.json')
+            .then(evRes => {
+                if (!evRes.ok) throw new Error('Menu evento non disponibile');
+                return evRes.json();
             })
-        ]).then(([allergeniData, data]) => {
+            .catch(() => null)
+        ]).then(([allergeniData, data, eventData]) => {
             allergeniIngredientiMap = allergeniData;
             menuData = data;
+            foodtruckEvent = eventData;
 
             if (initialHash === '#foodtruck' || initialHash === '#noglutine' || initialHash === '#terrasini') {
                 if (initialHash === '#foodtruck') currentStore = "FOODTRUCK";
@@ -262,6 +270,30 @@ document.addEventListener('DOMContentLoaded', function () {
     let lastRenderedStore = null;
     let lastRenderedLang = null;
 
+    function isFoodtruckEventActive() {
+        if (!foodtruckEvent || !foodtruckEvent.active || !foodtruckEvent.menu) return false;
+        const now = new Date();
+        const pad = n => String(n).padStart(2, '0');
+        const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+        if (foodtruckEvent.start && today < foodtruckEvent.start) return false;
+        if (foodtruckEvent.end && today > foodtruckEvent.end) return false;
+        return true;
+    }
+
+    function buildFoodtruckEventMenu(data) {
+        const merged = {};
+        Object.entries(foodtruckEvent.menu).forEach(([category, products]) => {
+            merged[category] = products;
+        });
+        const keepCategories = Array.isArray(foodtruckEvent.keep_categories) ? foodtruckEvent.keep_categories : [];
+        keepCategories.forEach(category => {
+            if (!data[category]) return;
+            const kept = data[category].filter(p => Array.isArray(p.available_in) && p.available_in.includes('FOODTRUCK'));
+            if (kept.length > 0) merged[category] = kept;
+        });
+        return merged;
+    }
+
     window.generateMenu = function generateMenu(modalId, menuType, force = false) {
         let contentId;
         if (modalId == 'menuModal' || modalId == 'productListingPage') {
@@ -306,6 +338,13 @@ document.addEventListener('DOMContentLoaded', function () {
             bold.textContent = 'Scrivici a ';
             bold.appendChild(a);
             banner.appendChild(title);
+            if (isFoodtruckEventActive() && foodtruckEvent.label) {
+                const eventLabel = document.createElement('p');
+                eventLabel.className = 'ft-banner-bold';
+                eventLabel.style.color = 'orange';
+                eventLabel.textContent = foodtruckEvent.label[currentLang] || foodtruckEvent.label.it;
+                banner.appendChild(eventLabel);
+            }
             banner.appendChild(text);
             banner.appendChild(bold);
             // Insert after the spiegazione div (menu explanation), not before
@@ -342,7 +381,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
         let hasMenuCategory = false;
 
-        for (const [categoryName, products] of Object.entries(menuData)) {
+        const menuSource = (menuType === 'FOODTRUCK' && isFoodtruckEventActive())
+            ? buildFoodtruckEventMenu(menuData)
+            : menuData;
+
+        for (const [categoryName, products] of Object.entries(menuSource)) {
             const filteredProducts = products.filter(p => p.available_in.includes(menuType));
 
             if (filteredProducts.length > 0) {
