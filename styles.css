@@ -15,6 +15,15 @@
     box-sizing: border-box;
 }
 
+/* Il sito è un'app-shell: il documento non deve mai scorrere.
+   Senza questo, scrollIntoView() (click sulle categorie) scorre anche
+   il documento e fa saltare in alto tutta la pagina. */
+html {
+    height: 100%;
+    overflow: hidden;
+    overflow: clip;
+}
+
 body {
     font-family: "CiccioCustom", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     margin: 0;
@@ -23,6 +32,7 @@ body {
     text-align: center;
     height: 100%;
     overflow: hidden;
+    overflow: clip;
     box-sizing: border-box;
 }
 
@@ -2703,18 +2713,21 @@ a {
 html {
     /* livello lontano: fiocchi piccoli, lento */
     --ciccio-snow-far:
-        radial-gradient(circle 1.2px at 12% 14%, rgba(255, 255, 255, .85) 99%, transparent 100%),
-        radial-gradient(circle 1px at 37% 33%, rgba(255, 255, 255, .70) 99%, transparent 100%),
-        radial-gradient(circle 1.3px at 61% 21%, rgba(255, 255, 255, .80) 99%, transparent 100%),
-        radial-gradient(circle 1px at 78% 58%, rgba(255, 255, 255, .65) 99%, transparent 100%),
-        radial-gradient(circle 1.2px at 29% 81%, rgba(255, 255, 255, .75) 99%, transparent 100%),
-        radial-gradient(circle 1px at 88% 92%, rgba(255, 255, 255, .60) 99%, transparent 100%);
+        radial-gradient(circle 1.2px at 12% 8%, rgba(255, 255, 255, .85) 99%, transparent 100%),
+        radial-gradient(circle 1px at 37% 22%, rgba(255, 255, 255, .70) 99%, transparent 100%),
+        radial-gradient(circle 1.3px at 68% 14%, rgba(255, 255, 255, .80) 99%, transparent 100%),
+        radial-gradient(circle 1px at 88% 30%, rgba(255, 255, 255, .65) 99%, transparent 100%),
+        radial-gradient(circle 1.2px at 22% 44%, rgba(255, 255, 255, .75) 99%, transparent 100%),
+        radial-gradient(circle 1px at 55% 55%, rgba(255, 255, 255, .60) 99%, transparent 100%),
+        radial-gradient(circle 1.1px at 78% 72%, rgba(255, 255, 255, .70) 99%, transparent 100%),
+        radial-gradient(circle 1px at 33% 88%, rgba(255, 255, 255, .60) 99%, transparent 100%);
     /* livello vicino: fiocchi più grandi, veloce */
     --ciccio-snow-near:
-        radial-gradient(circle 2px at 22% 24%, rgba(255, 255, 255, 1) 99%, transparent 100%),
-        radial-gradient(circle 1.7px at 55% 62%, rgba(255, 255, 255, .92) 99%, transparent 100%),
-        radial-gradient(circle 2.2px at 82% 12%, rgba(255, 255, 255, .96) 99%, transparent 100%),
-        radial-gradient(circle 1.8px at 41% 88%, rgba(255, 255, 255, .88) 99%, transparent 100%);
+        radial-gradient(circle 2px at 18% 16%, rgba(255, 255, 255, 1) 99%, transparent 100%),
+        radial-gradient(circle 1.7px at 62% 30%, rgba(255, 255, 255, .92) 99%, transparent 100%),
+        radial-gradient(circle 2.2px at 85% 48%, rgba(255, 255, 255, .96) 99%, transparent 100%),
+        radial-gradient(circle 1.8px at 35% 66%, rgba(255, 255, 255, .88) 99%, transparent 100%),
+        radial-gradient(circle 2.1px at 68% 86%, rgba(255, 255, 255, .90) 99%, transparent 100%);
 }
 
 /* --- hero della home --- */
@@ -2728,26 +2741,26 @@ html {
     position: absolute;
     top: -300px;
     right: -10px;
-    bottom: -300px;
+    bottom: -600px;
     left: -10px;
     z-index: 1;
     pointer-events: none;
     background-repeat: repeat;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent calc(100% - 300px));
-    mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent calc(100% - 300px));
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 94%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 94%);
     animation: ciccio-snow linear infinite;
     will-change: transform;
 }
 
 #landing-page>header::before {
     background-image: var(--ciccio-snow-far);
-    background-size: 170px 300px;
+    background-size: 150px 300px;
     animation-duration: 34s;
 }
 
 #landing-page>header::after {
     background-image: var(--ciccio-snow-near);
-    background-size: 230px 300px;
+    background-size: 200px 300px;
     animation-duration: 19s;
     opacity: .92;
 }
@@ -2765,26 +2778,26 @@ html {
     top: -300px;
     left: 0;
     right: 0;
-    height: calc(100% + 300px);
+    height: calc(100% + 600px);
     z-index: 900;
     pointer-events: none;
     background-repeat: repeat;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(300px + 20vh), transparent calc(300px + 55vh));
-    mask-image: linear-gradient(to bottom, #000 0, #000 calc(300px + 20vh), transparent calc(300px + 55vh));
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(300px + 40vh), transparent calc(300px + 75vh));
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(300px + 40vh), transparent calc(300px + 75vh));
     animation: ciccio-snow linear infinite;
     will-change: transform;
 }
 
 .modal::before {
     background-image: var(--ciccio-snow-far);
-    background-size: 170px 300px;
+    background-size: 150px 300px;
     animation-duration: 34s;
     opacity: .75;
 }
 
 .modal::after {
     background-image: var(--ciccio-snow-near);
-    background-size: 230px 300px;
+    background-size: 200px 300px;
     animation-duration: 19s;
     opacity: .62;
 }
@@ -2816,4 +2829,91 @@ html[data-snow="off"] .modal::after {
         transform: translate3d(0, -150px, 0);
         opacity: .4;
     }
+}
+
+/* ==================================================================
+   CORNICE NATALIZIA sulle foto prodotto
+   Due asset generati da img/cornice_natale_sito.svg:
+     scritta -> in alto a sinistra, proporzioni vere
+     marchio -> in basso a destra, proporzioni vere, con fondo bianco
+   L'anello è in CSS (stesso gradiente dell'SVG) così l'angolo coincide
+   sempre con i 16px di .product-img.
+   La geometria replica .product-img (width: 95%, margin: 10px,
+   height: 250px). Se cambi quella regola, aggiorna qui.
+   Spegnere: <html data-cornice="off">
+   ================================================================== */
+.menu-item {
+    position: relative;
+}
+
+.menu-item::before,
+.menu-item::after,
+.menu-item-info::before {
+    content: "";
+    position: absolute;
+    box-sizing: border-box;
+    top: 10px;
+    left: 2.5%;
+    width: 95%;
+    height: 250px;
+    pointer-events: none;
+}
+
+/* scritta: ancorata in alto a sinistra */
+.menu-item::before {
+    background: url("img/cornice_natale_scritta.svg") left top / auto 100% no-repeat;
+}
+
+/* anello: stesso gradiente dell'SVG riprodotto in CSS, così l'angolo
+   coincide sempre con i 16px di .product-img a qualsiasi larghezza.
+   Deborda di 1px perché la foto è posizionata in percentuale e
+   l'arrotondamento subpixel lascerebbe scoperto lo spigolo. */
+.menu-item::after {
+    top: 9px;
+    left: calc(2.5% - 1px);
+    width: calc(95% + 2px);
+    height: 252px;
+    border: 4px solid transparent;
+    border-radius: 17px;
+    background: linear-gradient(90deg,
+            #e58f00 0%, #e59003 8%, #e6960f 15%, #e9a122 22%, #ecaf3c 29%,
+            #f0c15f 35%, #f5d789 42%, #f8e39f 45%, #f6de92 52%,
+            #f3d271 64%, #eebe3c 81%, #e9a800 98%) border-box;
+    -webkit-mask:
+        linear-gradient(#000 0 0) padding-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#000 0 0) padding-box,
+        linear-gradient(#000 0 0);
+    mask-composite: exclude;
+}
+
+/* faccia e cappello: ancorati in basso a destra */
+.menu-item-info::before {
+    background: url("img/cornice_natale_marchio.svg") right bottom / auto 100% no-repeat;
+}
+
+html[data-cornice="off"] .menu-item::before,
+html[data-cornice="off"] .menu-item::after,
+html[data-cornice="off"] .menu-item-info::before {
+    display: none;
+}
+
+/* ==================================================================
+   TEMA NATALE — fondo verde pino
+   Stessa luminosità di #0e0e0e, così il contrasto con arancio e oro
+   resta identico. Spegnere: <html data-natale="off">
+   ================================================================== */
+html:not([data-natale="off"]) body,
+html:not([data-natale="off"]) .container,
+html:not([data-natale="off"]) footer,
+html:not([data-natale="off"]) .merch-card,
+html:not([data-natale="off"]) #feedbackModal select option {
+    background-color: #0d1d15;
+}
+
+html:not([data-natale="off"]) #landing-page,
+html:not([data-natale="off"]) #menu-scroll-wrapper {
+    scrollbar-color: #3d5449 #0d1d15;
 }
