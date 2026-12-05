@@ -33,6 +33,15 @@
         "available_in": [
           "FOODTRUCK"
         ]
+      },
+      {
+        "title": "AMERICAN BACONCHEESE MINI",
+        "price": 7,
+        "ingredients": "bun, burger di manzo, cheddar, bacon, pomodoro, lattuga, salsa Ciccio's",
+        "thumb": "./img/menu/classic/americanbaconcheese.webp",
+        "available_in": [
+          "FOODTRUCK"
+        ]
       }
     ],
     "BURGER": [
@@ -59,6 +68,15 @@
         "price": 10,
         "ingredients": "bun, burger di manzo 170g, cheddar, bacon, salsa Ciccio's",
         "thumb": "./img/menu/classic/baconcheeseburger.webp",
+        "available_in": [
+          "FOODTRUCK"
+        ]
+      },
+      {
+        "title": "AMERICAN BACONCHEESE",
+        "price": 10,
+        "ingredients": "bun, burger di manzo 170g, cheddar, bacon, pomodoro, lattuga, salsa Ciccio's",
+        "thumb": "./img/menu/classic/americanbaconcheese.webp",
         "available_in": [
           "FOODTRUCK"
         ]
