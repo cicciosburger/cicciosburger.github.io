@@ -338,13 +338,6 @@ document.addEventListener('DOMContentLoaded', function () {
             bold.textContent = 'Scrivici a ';
             bold.appendChild(a);
             banner.appendChild(title);
-            if (isFoodtruckEventActive() && foodtruckEvent.label) {
-                const eventLabel = document.createElement('p');
-                eventLabel.className = 'ft-banner-bold';
-                eventLabel.style.color = 'orange';
-                eventLabel.textContent = foodtruckEvent.label[currentLang] || foodtruckEvent.label.it;
-                banner.appendChild(eventLabel);
-            }
             banner.appendChild(text);
             banner.appendChild(bold);
             // Insert after the spiegazione div (menu explanation), not before

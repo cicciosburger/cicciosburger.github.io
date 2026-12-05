@@ -2,12 +2,19 @@
   "active": true,
   "start": "2026-12-04",
   "end": null,
-  "label": {
-    "it": "Menù evento — dal 5 dicembre",
-    "en": "Event menu — from 5 December"
-  },
   "keep_categories": [],
   "menu": {
+    "STARTERS": [
+      {
+        "title": "FRIES",
+        "price": 4,
+        "ingredients": "patate con buccia**",
+        "thumb": "./img/menu/starters/fries.webp",
+        "available_in": [
+          "FOODTRUCK"
+        ]
+      }
+    ],
     "MINI BURGER (formato mini, stessi ingredienti)": [
       {
         "title": "CHEESEBURGER MINI",
@@ -61,17 +68,6 @@
         "price": 10,
         "ingredients": "bun, burger di manzo 170g, songino, brie, cipolla caramellata, bacon, salsa Ciccio's",
         "thumb": "./img/menu/ciccios/brie.webp",
-        "available_in": [
-          "FOODTRUCK"
-        ]
-      }
-    ],
-    "STARTERS": [
-      {
-        "title": "FRIES",
-        "price": 4,
-        "ingredients": "patate con buccia**",
-        "thumb": "./img/menu/starters/fries.webp",
         "available_in": [
           "FOODTRUCK"
         ]
