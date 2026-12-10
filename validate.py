@@ -17,6 +17,27 @@ def load_json(path):
     return None
 
 
+def run_eslint():
+    """Controllo statico dei nomi non definiti (no-undef) via ESLint."""
+    files = [f for f in ('script.js', 'translations.js') if os.path.exists(f)]
+    if not files:
+        return False
+    cmd = 'npx --yes eslint@9 ' + ' '.join(files)
+    try:
+        res = subprocess.run(cmd, capture_output=True, text=True, check=False, shell=True)
+    except FileNotFoundError:
+        print("  [WARNING] npx non trovato nel PATH, salto il controllo no-undef")
+        return False
+    output = (res.stdout or '').strip() or (res.stderr or '').strip()
+    if res.returncode != 0:
+        print("  [ERROR] Nomi non definiti (ESLint no-undef):")
+        for line in output.split('\n'):
+            print(f"    {line}")
+        return True
+    print("  [OK] nessun nome non definito.")
+    return False
+
+
 def check_menu(menu, source, allergeni):
     """Controlla immagini, campi obbligatori e allergeni di un menu."""
     error = False
@@ -106,6 +127,10 @@ def validate():
                     print(f"  [OK] {js_file} sintassi valida.")
             except FileNotFoundError:
                 print(f"  [WARNING] Node.js non trovato nel PATH, impossibile eseguire il lint di {js_file}")
+
+    print("\n6. Controllo nomi non definiti (ESLint no-undef)...")
+    if run_eslint():
+        error = True
 
     if error:
         print("\n[FALLITO] ALCUNI TEST SONO FALLITI. Controlla gli errori sopra.")
