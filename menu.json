@@ -1116,20 +1116,6 @@
       ]
     },
     {
-      "title": "BBQ CICCIO'S 25gr",
-      "price": 0.4,
-      "ingredients": null,
-      "thumb": "./img/menu/salse/bbqciccios.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
-      ]
-    },
-    {
       "title": "KETCHUP CICCIO'S 25gr",
       "price": 0.4,
       "ingredients": null,
