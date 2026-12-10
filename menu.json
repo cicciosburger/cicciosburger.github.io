@@ -174,15 +174,6 @@
       ]
     },
     {
-      "title": "TALÈ",
-      "price": 9.9,
-      "ingredients": "bun, burger di manzo 170g, songino, taleggio, guanciale croccante, pere caramellate, nocciole, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/tale.webp",
-      "available_in": [
-        "STADIO"
-      ]
-    },
-    {
       "title": "TUMA",
       "price": 9.9,
       "ingredients": "bun, burger di manzo 170g, songino, cipolla caramellata, tuma caramellata al miele, cipolla croccante, salsa Ciccio's",
@@ -279,15 +270,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA"
-      ]
-    },
-    {
-      "title": "ZOLA",
-      "price": 9.9,
-      "ingredients": "bun, burger di manzo 170g, songino, gorgonzola, pere caramellate, noci",
-      "thumb": "./img/menu/ciccios/zola.webp",
-      "available_in": [
-        "STADIO"
       ]
     },
     {
@@ -469,15 +451,6 @@
       ]
     },
     {
-      "title": "ZOLA MENU",
-      "price": 14.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/zola.webp",
-      "available_in": [
-        "STADIO"
-      ]
-    },
-    {
       "title": "BRIE MENU",
       "price": 14.9,
       "ingredients": null,
@@ -535,15 +508,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA"
-      ]
-    },
-    {
-      "title": "TALE' MENU",
-      "price": 14.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/tale.webp",
-      "available_in": [
-        "STADIO"
       ]
     },
     {
