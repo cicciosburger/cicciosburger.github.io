@@ -25,8 +25,7 @@ function updateStoreStatusAndOrder() {
         const storeSchedules = {
             'LUMIA': [{ start: 12 * 60, end: 15 * 60 }, { start: 18 * 60 + 30, end: 23 * 60 }],
             'STADIO': [{ start: 12 * 60, end: 23 * 60 }],
-            'SPERLINGA': [{ start: 18 * 60 + 30, end: 23 * 60 }],
-            'GLUTENFREE': [{ start: 18 * 60 + 30, end: 23 * 60 }]
+            'SPERLINGA': [{ start: 18 * 60 + 30, end: 23 * 60 }]
         };
 
         const grid = document.querySelector('.location-grid');
@@ -77,12 +76,24 @@ document.addEventListener('DOMContentLoaded', function () {
     updateStoreStatusAndOrder();
     setInterval(updateStoreStatusAndOrder, 60000);
 
+    // Store dismessi: i vecchi link diretti finiscono in home invece di mostrare un menu vuoto
+    function redirectLegacyStoreHash() {
+        const legacyHashes = ['#noglutine', '#menu-glutenfree', '#menu-mondello'];
+        if (legacyHashes.includes(window.location.hash.toLowerCase())) {
+            history.replaceState(null, '', '#home');
+            return true;
+        }
+        return false;
+    }
+
+    redirectLegacyStoreHash();
+
     const initialHash = window.location.hash;
 
     if (initialHash && initialHash !== '#' && initialHash !== '#home') {
         const landing = document.getElementById('landing-page');
         if (landing) landing.style.display = 'none';
-        if (initialHash.startsWith('#menu-') || initialHash === '#foodtruck' || initialHash === '#noglutine' || initialHash === '#terrasini') {
+        if (initialHash.startsWith('#menu-') || initialHash === '#foodtruck' || initialHash === '#terrasini') {
             const productPage = document.getElementById('productListingPage');
             if (productPage) productPage.style.display = 'block';
         }
@@ -218,9 +229,8 @@ document.addEventListener('DOMContentLoaded', function () {
             menuData = data;
             foodtruckEvent = eventData;
 
-            if (initialHash === '#foodtruck' || initialHash === '#noglutine' || initialHash === '#terrasini') {
+            if (initialHash === '#foodtruck' || initialHash === '#terrasini') {
                 if (initialHash === '#foodtruck') currentStore = "FOODTRUCK";
-                else if (initialHash === '#noglutine') currentStore = "GLUTENFREE";
                 else if (initialHash === '#terrasini') currentStore = "TERRASINI";
 
                 const productPage = document.getElementById('productListingPage');
@@ -1768,6 +1778,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.handleRouting = function () {
         document.documentElement.classList.remove('has-initial-hash');
+        redirectLegacyStoreHash();
         const hash = window.location.hash.substring(1);
         const landing = document.getElementById('landing-page');
 
@@ -1809,10 +1820,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 const params = new URLSearchParams(hash.substring(paramIndex + 1));
                 idScontrino = params.get('id_scontrino');
             }
-        } else if (hash === 'foodtruck' || hash === 'noglutine') {
+        } else if (hash === 'foodtruck') {
             modalId = 'productListingPage';
             doSpecialRoute = true;
-            newStore = hash === 'foodtruck' ? "FOODTRUCK" : "GLUTENFREE";
+            newStore = "FOODTRUCK";
             history.replaceState(null, '', '#menu-' + newStore.toLowerCase());
         } else if (hash.startsWith('menu-')) {
             modalId = 'productListingPage';

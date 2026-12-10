@@ -10,8 +10,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE",
         "FOODTRUCK"
       ]
     },
@@ -24,8 +22,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -51,8 +48,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -64,8 +60,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -77,17 +72,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "MEAT BALLS 8PZ",
-      "price": "4,50€",
-      "ingredients": "polpettine di carne fatte a mano con speciale panatura al formaggio* sg",
-      "thumb": "./img/menu/starters/meatball.webp",
-      "available_in": [
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -99,17 +84,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "PROVOLA GOAT",
-      "price": 4.5,
-      "ingredients": "provola dolce con tripla pastellatura a mano* sg",
-      "thumb": "./img/menu/starters/provolagoat.webp",
-      "available_in": [
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -121,8 +96,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -134,8 +108,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -147,26 +120,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "STRIPE DI POLLO",
-      "price": "5,90€",
-      "ingredients": "stripe di pollo",
-      "thumb": "./img/menu/starters/stripe_pollo.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "ANELLI DI CIPOLLA",
-      "price": "4,00€",
-      "ingredients": "anelli di cipolla",
-      "thumb": "./img/menu/starters/anelli_cipolla.webp",
-      "available_in": [
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     }
   ],
@@ -205,8 +159,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -229,8 +182,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -242,8 +194,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -270,7 +221,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "MONDELLO",
         "FOODTRUCK"
       ]
     },
@@ -283,8 +233,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -296,8 +245,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -309,8 +257,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -322,80 +269,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "BRIE ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di manzo sg, songino, brie, cipolla caramellata, bacon, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/brie.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "TUMA ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di manzo sg, songino, cipolla caramellata, tuma caramellata al miele, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/tuma.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "PANCETTA ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di manzo sg, songino, scamorza, pancetta dolce, cipolla caramellata, confettura di fichi, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/pancetta.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "DOUBLE TRIPLE ",
-      "price": 15.9,
-      "ingredients": "bun sg, doppio burger di manzo sg, triplo cheddar, doppio bacon, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/doubletriple.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "SUPER CRISPY ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di pollo fritto con panatura super croccante* sg, lattuga, pomodoro, maionese",
-      "thumb": "./img/menu/ciccios/supercrispy.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "GREEN ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger vegetale, lattuga, cheddar, cipolla caramellata, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/green.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "OLD SCHOOL ",
-      "price": 13.9,
-      "ingredients": "bun sg, burger di manzo sg, doppio cheddar, cipolla caramellata, doppio bacon, salsa white Ciccio's, salsa bbq",
-      "thumb": "./img/menu/ciccios/oldschool.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "BIG ",
-      "price": 15.9,
-      "ingredients": "bun sg, doppio burger di manzo sg, pomodoro, lattuga, cheddar, scamorza, bacon, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/BIG.webp",
-      "available_in": [
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -419,7 +293,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "MONDELLO",
         "FOODTRUCK"
       ]
     },
@@ -433,7 +306,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "MONDELLO",
         "FOODTRUCK"
       ]
     },
@@ -447,7 +319,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "MONDELLO",
         "FOODTRUCK"
       ]
     },
@@ -461,44 +332,7 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "MONDELLO",
         "FOODTRUCK"
-      ]
-    },
-    {
-      "title": "HAMBURGER ",
-      "price": 10.5,
-      "ingredients": "bun sg, burger di manzo sg, salsa Ciccio's",
-      "thumb": "./img/menu/classic/hamburger.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "CHEESEBURGER ",
-      "price": 11.9,
-      "ingredients": "bun sg, burger di manzo sg, cheddar, salsa Ciccio's",
-      "thumb": "./img/menu/classic/cheeseburger.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "BACON CHEESEBURGER ",
-      "price": 12.9,
-      "ingredients": "bun sg, burger di manzo sg, cheddar, bacon, salsa Ciccio's",
-      "thumb": "./img/menu/classic/baconcheeseburger.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "AMERICAN BACONCHEESE ",
-      "price": 12.9,
-      "ingredients": "bun sg, burger di manzo sg, cheddar, bacon, pomodoro, lattuga, salsa Ciccio's",
-      "thumb": "./img/menu/classic/americanbaconcheese.webp",
-      "available_in": [
-        "GLUTENFREE"
       ]
     }
   ],
@@ -546,17 +380,7 @@
       "available_in": []
     }
   ],
-  "HAPPY CICCIO'S": [
-    {
-      "title": "HAPPY CICCIO'S",
-      "price": 10.9,
-      "ingredients": "Hamburger / Cheeseburger / Mini Super Crispy + Patatine + Acqua 25cl / Coca Cola 15cl",
-      "thumb": "./img/menu/classic/happc-1.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    }
-  ],
+  "HAPPY CICCIO'S": [],
   "MENU(Panino + Patatine + Starter a scelta*** + Bibita)": [
     {
       "title": "HAPPY CICCIO'S",
@@ -567,8 +391,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -605,8 +428,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -625,8 +447,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -638,8 +459,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -651,8 +471,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -664,8 +483,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -677,8 +495,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -690,8 +507,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -703,8 +519,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -727,8 +542,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -740,8 +554,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -753,8 +566,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -766,8 +578,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     }
   ],
@@ -782,8 +593,6 @@
         "STADIO",
         "TERRASINI",
         "SPERLINGA",
-        "GLUTENFREE",
-        "MONDELLO",
         "FOODTRUCK"
       ]
     },
@@ -796,9 +605,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -810,9 +617,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -824,9 +629,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -838,9 +641,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -852,9 +653,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -866,9 +665,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -880,9 +677,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -894,9 +689,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -908,9 +701,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "GLUTENFREE",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -922,9 +713,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -936,9 +725,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -950,8 +737,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -963,8 +749,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -976,8 +761,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -989,8 +773,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -1002,8 +785,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -1015,26 +797,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "ANGELO PORETTI SENZA GLUTINE 33CL",
-      "price": 3.5,
-      "ingredients": null,
-      "thumb": "./img/menu/bibite/poretti.webp",
-      "available_in": [
-        "GLUTENFREE"
-      ]
-    },
-    {
-      "title": "DAMM DAURA SENZA GLUTINE 33CL",
-      "price": 4.5,
-      "ingredients": null,
-      "thumb": "./img/menu/bibite/daura_damm.webp",
-      "available_in": [
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     }
   ],
@@ -1048,9 +811,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -1062,17 +823,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
-      ]
-    },
-    {
-      "title": "SALSA CHEDDAR E BACON",
-      "price": 7,
-      "ingredients": "salsa cheddar calda e bacon sg",
-      "thumb": "./img/menu/salse/salsaCheddarBacon.webp",
-      "available_in": [
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -1084,8 +835,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -1097,8 +847,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO"
+        "SPERLINGA"
       ]
     },
     {
@@ -1110,9 +859,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     },
     {
@@ -1124,9 +871,7 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA",
-        "MONDELLO",
-        "GLUTENFREE"
+        "SPERLINGA"
       ]
     }
   ],
