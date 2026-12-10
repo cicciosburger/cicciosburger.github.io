@@ -3,6 +3,17 @@ let recaptchaWidgetId;
 let recaptchaOrderWidgetId;
 let recaptchaCopWidgetId;
 
+// Store dismessi: i vecchi link diretti finiscono in home invece di mostrare un menu vuoto.
+// Top-level di proposito: window.handleRouting viene definito fuori dal callback DOMContentLoaded.
+function redirectLegacyStoreHash() {
+    const legacyHashes = ['#noglutine', '#menu-glutenfree', '#menu-mondello'];
+    if (legacyHashes.includes(window.location.hash.toLowerCase())) {
+        history.replaceState(null, '', '#home');
+        return true;
+    }
+    return false;
+}
+
 // Function to dynamically check store hours and order open stores first
 function updateStoreStatusAndOrder() {
     try {
@@ -77,15 +88,6 @@ document.addEventListener('DOMContentLoaded', function () {
     setInterval(updateStoreStatusAndOrder, 60000);
 
     // Store dismessi: i vecchi link diretti finiscono in home invece di mostrare un menu vuoto
-    function redirectLegacyStoreHash() {
-        const legacyHashes = ['#noglutine', '#menu-glutenfree', '#menu-mondello'];
-        if (legacyHashes.includes(window.location.hash.toLowerCase())) {
-            history.replaceState(null, '', '#home');
-            return true;
-        }
-        return false;
-    }
-
     redirectLegacyStoreHash();
 
     const initialHash = window.location.hash;
