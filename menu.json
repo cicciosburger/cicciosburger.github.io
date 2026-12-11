@@ -26,20 +26,6 @@
       ]
     },
     {
-      "title": "BACON CHEDDAR FRIES",
-      "price": 7.0,
-      "ingredients": "patate con buccia**, crema cheddar home made, bacon croccante",
-      "thumb": "./img/menu/starters/baconcheesefries.webp",
-      "available_in": []
-    },
-    {
-      "title": "BACON CHEDDAR FRIES ",
-      "price": 7.0,
-      "ingredients": "patate con buccia**, crema cheddar home made sg, bacon croccante",
-      "thumb": "./img/menu/starters/baconcheesefries.webp",
-      "available_in": []
-    },
-    {
       "title": "NUGGETS",
       "price": "da 2,70€",
       "ingredients": "bocconcini di pollo tritato pastellati fatti a mano*",
