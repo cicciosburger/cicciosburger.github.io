@@ -149,17 +149,6 @@
       ]
     },
     {
-      "title": "GOMU GOMU",
-      "price": 9.9,
-      "ingredients": "bun, coscia di pollo marinata e fritta con panatura al panko, salsa special jalapeno, lattuga, peperoncino",
-      "thumb": "./img/menu/ciccios/gomugomu.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "SPERLINGA"
-      ]
-    },
-    {
       "title": "TUMA",
       "price": 9.9,
       "ingredients": "bun, burger di manzo 170g, songino, cipolla caramellata, tuma caramellata al miele, cipolla croccante, salsa Ciccio's",
@@ -505,17 +494,6 @@
         "LUMIA",
         "STADIO",
         "TERRASINI",
-        "SPERLINGA"
-      ]
-    },
-    {
-      "title": "GOMU GOMU MENU",
-      "price": 14.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/gomugomu.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
         "SPERLINGA"
       ]
     },
