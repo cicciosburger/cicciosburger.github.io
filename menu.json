@@ -833,28 +833,5 @@
         "SPERLINGA"
       ]
     }
-  ],
-  "SWEETS": [
-    {
-      "title": "KISS",
-      "price": 3.5,
-      "ingredients": "bun, nutella, bacon",
-      "thumb": "./img/menu/dolci/kiss.webp",
-      "available_in": []
-    },
-    {
-      "title": "TIRAMICICCIO'S",
-      "price": 4.5,
-      "ingredients": "tiramisù",
-      "thumb": "./img/menu/dolci/tiramiciccios.webp",
-      "available_in": []
-    },
-    {
-      "title": "BROOKIES",
-      "price": 4.5,
-      "ingredients": "brookies",
-      "thumb": "./img/menu/dolci/brookies.webp",
-      "available_in": []
-    }
   ]
 }

@@ -10,7 +10,6 @@ const TRANSLATIONS = {
         "BURGERS": "BURGERS",
         "Burgers": "BURGERS",
         "SPECIAL": "SPECIALS",
-        "SWEETS": "DESSERTS",
         "SALSE": "SAUCES",
         "BIBITE": "DRINKS",
         "MENU": "COMBO MENUS",
