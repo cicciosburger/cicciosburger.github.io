@@ -783,12 +783,7 @@
       "price": 7,
       "ingredients": "salsa cheddar calda e bacon",
       "thumb": "./img/menu/salse/salsaCheddarBacon.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA"
-      ]
+      "available_in": []
     },
     {
       "title": "THAI 60ML",
