@@ -14,6 +14,15 @@ function redirectLegacyStoreHash() {
     return false;
 }
 
+// Alias #merch -> #orderModal: il merchandising vive dentro il modal ordini
+function normalizeMerchHash() {
+    if (window.location.hash.toLowerCase() === '#merch') {
+        history.replaceState(null, '', '#orderModal');
+        return true;
+    }
+    return false;
+}
+
 // Function to dynamically check store hours and order open stores first
 function updateStoreStatusAndOrder() {
     try {
@@ -89,6 +98,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Store dismessi: i vecchi link diretti finiscono in home invece di mostrare un menu vuoto
     redirectLegacyStoreHash();
+    normalizeMerchHash();
 
     const initialHash = window.location.hash;
 
@@ -1781,6 +1791,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.handleRouting = function () {
         document.documentElement.classList.remove('has-initial-hash');
         redirectLegacyStoreHash();
+        normalizeMerchHash();
         const hash = window.location.hash.substring(1);
         const landing = document.getElementById('landing-page');
 
