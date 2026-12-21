@@ -38,10 +38,10 @@
       ]
     },
     {
-      "title": "CHICKEN POP CORN",
+      "title": "LINGOTTINI",
       "price": "da 2,70€",
-      "ingredients": "polpettine di pollo fatte a mano con speciale panatura super croccante*",
-      "thumb": "./img/menu/starters/chickenpopcorn.webp",
+      "ingredients": "Maxi nuggets di pollo con panatura super croccante*",
+      "thumb": "./img/menu/starters/lingottini.webp",
       "available_in": [
         "LUMIA",
         "STADIO",
@@ -50,10 +50,34 @@
       ]
     },
     {
-      "title": "MEAT BALLS",
-      "price": "da 2,70€",
-      "ingredients": "polpettine di carne fatte a mano con speciale panatura al formaggio*",
-      "thumb": "./img/menu/starters/meatball.webp",
+      "title": "ANELLI DI CIPOLLA 6PZ",
+      "price": 3.9,
+      "ingredients": "anelli di cipolla",
+      "thumb": "./img/menu/starters/anelli_cipolla.webp",
+      "available_in": [
+        "LUMIA",
+        "STADIO",
+        "TERRASINI",
+        "SPERLINGA"
+      ]
+    },
+    {
+      "title": "ANELLI DI ZUCCHINE 6PZ",
+      "price": 3.9,
+      "ingredients": "anelli di zucchine",
+      "thumb": "./img/menu/starters/anelli_zucchine.webp",
+      "available_in": [
+        "LUMIA",
+        "STADIO",
+        "TERRASINI",
+        "SPERLINGA"
+      ]
+    },
+    {
+      "title": "MIX CIPOLLE E ZUCCHINE 4PZ+4PZ",
+      "price": 4.5,
+      "ingredients": "anelli di cipolla, anelli di zucchine",
+      "thumb": "./img/menu/starters/mix_anelli.webp",
       "available_in": [
         "LUMIA",
         "STADIO",
@@ -90,18 +114,6 @@
       "price": "da 2,70€",
       "ingredients": "nuggets vegetali**",
       "thumb": "./img/menu/starters/greennuggets.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA"
-      ]
-    },
-    {
-      "title": "LINGOTTI 2PZ",
-      "price": 4.5,
-      "ingredients": "Maxi nuggets di pollo con panatura super croccante*",
-      "thumb": "./img/menu/starters/lingottinocheddar.webp",
       "available_in": [
         "LUMIA",
         "STADIO",

@@ -31,8 +31,8 @@ const TRANSLATIONS = {
         noteFresh: { it: "* Prodotto fresco, lavorato e abbattuto", en: "* Fresh product, processed and blast chilled" },
         noteFrozen: { it: "** Prodotto congelato", en: "** Frozen product" },
         noteStarters: {
-            it: "*** Starters a scelta tra: nuggets, meatball, chicken pop corn, green nuggets(la variante green è solo per il menu Green)",
-            en: "*** Starters choice of: nuggets, meatballs, chicken pop corn, green nuggets (green option is only for Green menu)"
+            it: "*** Starters a scelta tra: nuggets 2pz, anelli di cipolla 3pz, anelli di zucchina 3pz",
+            en: "*** Choice of starter: nuggets 2pcs, onion rings 3pcs, zucchini rings 3pcs"
         },
         disclaimerTranslation: {
             it: "⚠️ Le traduzioni in inglese sono a scopo informativo. Per informazioni ufficiali e per allergie o intolleranze alimentari, si prega di fare sempre riferimento al personale di cassa.",
@@ -57,6 +57,7 @@ const TRANSLATIONS = {
         "Alette di pollo pastellate e fritte laccate con salsa thai": "Battered and fried chicken wings glazed with thai sauce",
         "Maxi nuggets di pollo con panatura super croccante*": "Maxi chicken nuggets with super crispy breading*",
         "anelli di cipolla": "onion rings",
+        "anelli di zucchine": "zucchini rings",
         "bacon": "bacon",
         "bacon croccante": "crispy bacon",
         "bocconcini di pollo tritato pastellati faits a mano*": "hand-battered minced chicken bites*",
