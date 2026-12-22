@@ -38,6 +38,27 @@ def run_eslint():
     return False
 
 
+def split_ingredients(text):
+    """Divide gli ingredienti sulle virgole senza spezzare quelle tra parentesi."""
+    parts = []
+    current = ''
+    depth = 0
+    for ch in str(text):
+        if ch == '(':
+            depth += 1
+        elif ch == ')':
+            depth = max(0, depth - 1)
+        if ch == ',' and depth == 0:
+            if current.strip():
+                parts.append(current.strip())
+            current = ''
+        else:
+            current += ch
+    if current.strip():
+        parts.append(current.strip())
+    return parts
+
+
 def check_menu(menu, source, allergeni):
     """Controlla immagini, campi obbligatori e allergeni di un menu."""
     error = False
@@ -65,7 +86,7 @@ def check_menu(menu, source, allergeni):
             ingredients = item.get('ingredients')
             # Ignoriamo i menù combo
             if ingredients and '+' not in ingredients:
-                for ing in str(ingredients).split(','):
+                for ing in split_ingredients(ingredients):
                     name = ing.split(':')[0].strip()
                     if name and name not in allergeni:
                         print(f"  [ERROR] Manca allergene per: '{name}' (nel prodotto '{title}')")

@@ -23,6 +23,24 @@ function normalizeMerchHash() {
     return false;
 }
 
+function splitIngredients(text) {
+    const parts = [];
+    let current = '';
+    let depth = 0;
+    for (const ch of String(text)) {
+        if (ch === '(') depth += 1;
+        else if (ch === ')') depth = Math.max(0, depth - 1);
+        if (ch === ',' && depth === 0) {
+            if (current.trim()) parts.push(current.trim());
+            current = '';
+        } else {
+            current += ch;
+        }
+    }
+    if (current.trim()) parts.push(current.trim());
+    return parts;
+}
+
 // Function to dynamically check store hours and order open stores first
 function updateStoreStatusAndOrder() {
     try {
@@ -563,7 +581,7 @@ document.addEventListener('DOMContentLoaded', function () {
         product.allergeniIngredientiMap = {};
         let ingredienti = [];
         if (product.ingredients) {
-            ingredienti = product.ingredients.split(",").map(i => i.trim());
+            ingredienti = splitIngredients(product.ingredients);
         }
 
         ingredienti.forEach(ingrediente => {
@@ -606,7 +624,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         let ingredients = [];
         if (product.ingredients) {
-            ingredients = product.ingredients.split(",").map(i => i.trim());
+            ingredients = splitIngredients(product.ingredients);
         }
 
         const inlineText = document.createElement('p');

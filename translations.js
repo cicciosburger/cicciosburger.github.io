@@ -147,7 +147,9 @@ const TRANSLATIONS = {
         "cipollotto": "spring onion",
         "acciughe": "anchovies",
         "uva sultanina": "sultanas",
-        "pinoli": "pine nuts"
+        "pinoli": "pine nuts",
+        "insalata mix indivia (cipollotto, acciughe, uva sultanina, pinoli)": "endive mix salad (spring onion, anchovies, sultanas, pine nuts)",
+        "scamorza affumicata": "smoked scamorza cheese"
     },
 
     // Allergen Labels (Italian -> English)
