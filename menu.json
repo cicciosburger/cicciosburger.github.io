@@ -16,7 +16,7 @@
     {
       "title": "WAFFLE FRIES",
       "price": 3.5,
-      "ingredients": "patatine waffle",
+      "ingredients": "patatine waffle**",
       "thumb": "./img/menu/starters/wafflefries.webp",
       "available_in": [
         "LUMIA",
@@ -123,6 +123,18 @@
     }
   ],
   "CICCIO'S BURGER": [
+    {
+      "title": "INDIVIA",
+      "price": 9.9,
+      "ingredients": "bun, burger di manzo 170g, indivia, cipollotto, acciughe, uva sultanina, pinoli, salsa white Ciccio's, pancetta",
+      "thumb": "./img/logocleanbigsmaller.svg",
+      "available_in": [
+        "LUMIA",
+        "STADIO",
+        "TERRASINI",
+        "SPERLINGA"
+      ]
+    },
     {
       "title": "CASARO",
       "price": 9.9,

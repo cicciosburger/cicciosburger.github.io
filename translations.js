@@ -98,10 +98,12 @@ const TRANSLATIONS = {
         "nuggets vegetali**": "veggie nuggets**",
         "nutella": "Nutella",
         "olio evo": "extra virgin olive oil",
+        "pancetta": "cured pork belly (pancetta)",
         "pancetta dolce": "sweet cured pork belly (pancetta)",
         "pane": "bread",
         "patate al forno": "roasted potatoes",
         "patate con buccia**": "skin-on fries**",
+        "patatine waffle**": "waffle fries**",
         "patatine waffle": "waffle fries",
         "peperoncino": "chili pepper",
         "pere caramellate": "caramelized pears",
@@ -140,7 +142,12 @@ const TRANSLATIONS = {
         "tuma caramellata al miele": "honey caramelized tuma cheese",
         "tuma caramellata con confettura di pesca gialla": "caramelized tuma cheese with yellow peach jam",
         "composta di cipolla rossa": "red onion compote",
-        "tuma": "tuma cheese"
+        "tuma": "tuma cheese",
+        "indivia": "endive",
+        "cipollotto": "spring onion",
+        "acciughe": "anchovies",
+        "uva sultanina": "sultanas",
+        "pinoli": "pine nuts"
     },
 
     // Allergen Labels (Italian -> English)
