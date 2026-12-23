@@ -260,18 +260,6 @@
       ]
     },
     {
-      "title": "BIG",
-      "price": 11.9,
-      "ingredients": "bun, doppio burger di manzo 170g, pomodoro, lattuga, cheddar, scamorza, bacon, salsa Ciccio's",
-      "thumb": "./img/menu/ciccios/BIG.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA"
-      ]
-    },
-    {
       "title": "FAVORITA",
       "price": 9.9,
       "ingredients": "bun, burger di manzo 170g, salsa white Ciccio's, songino, scamorza, arance caramellate, guanciale croccante, cipolla croccante",
@@ -417,18 +405,6 @@
       "ingredients": null,
       "thumb": "./img/menu/ciccios/calabrese2.webp",
       "available_in": []
-    },
-    {
-      "title": "BIG MENU",
-      "price": 16.9,
-      "ingredients": null,
-      "thumb": "./img/menu/ciccios/BIG.webp",
-      "available_in": [
-        "LUMIA",
-        "STADIO",
-        "TERRASINI",
-        "SPERLINGA"
-      ]
     },
     {
       "title": "PORCHETTA 2.0 MENU",
