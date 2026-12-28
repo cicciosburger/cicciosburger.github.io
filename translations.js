@@ -103,6 +103,7 @@ const TRANSLATIONS = {
         "pane": "bread",
         "patate al forno": "roasted potatoes",
         "patate con buccia**": "skin-on fries**",
+        "fritte nel beef tallow": "fried in beef tallow",
         "patatine waffle**": "waffle fries**",
         "patatine waffle": "waffle fries",
         "peperoncino": "chili pepper",
