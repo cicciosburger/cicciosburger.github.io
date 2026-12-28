@@ -14,6 +14,15 @@
       ]
     },
     {
+      "title": "BEEF TALLOW FRIES",
+      "price": 3.5,
+      "ingredients": "patate con buccia**",
+      "thumb": "./img/menu/starters/fries.webp",
+      "available_in": [
+        "STADIO"
+      ]
+    },
+    {
       "title": "WAFFLE FRIES",
       "price": 3.5,
       "ingredients": "patatine waffle**",
