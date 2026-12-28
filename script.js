@@ -60,6 +60,9 @@ function updateStoreStatusAndOrder() {
         }
         const currentMins = hour * 60 + minute;
 
+        // Negozi temporaneamente chiusi (mostrati come "Chiuso" indipendentemente dall'orario)
+        const temporarilyClosedStores = new Set(['SPERLINGA']);
+
         const storeSchedules = {
             'LUMIA': [{ start: 12 * 60, end: 15 * 60 }, { start: 18 * 60 + 30, end: 23 * 60 }],
             'STADIO': [{ start: 12 * 60, end: 23 * 60 }],
@@ -79,6 +82,17 @@ function updateStoreStatusAndOrder() {
             if (storeKey === 'FOODTRUCK') {
                 if (badge) badge.remove();
                 card.style.order = '10';
+                return;
+            }
+
+            if (temporarilyClosedStores.has(storeKey)) {
+                if (badge) {
+                    badge.textContent = 'Chiuso';
+                    badge.className = 'loc-badge badge-closed';
+                }
+                card.classList.remove('store-open');
+                card.classList.add('store-closed');
+                card.style.order = '5';
                 return;
             }
 
